@@ -1,13 +1,9 @@
 <div align="center">
 
-<!-- Animated banner: https://github.com/kyechan99/capsule-render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Sina%20Ein%20Mahabadi&fontSize=42&fontColor=F8FAFC&fontAlignY=38&animation=twinkling" alt="Animated banner with the name Sina Ein Mahabadi" width="100%" />
+<!-- Keep the three animated GIF assets beside this README in the profile repository. -->
+<img src="./animated-profile-banner.gif" alt="Animated banner introducing Sina Ein Mahabadi" width="100%" />
 
 <br />
-
-<a href="mailto:sinamahabadi84@gmail.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Computer+Engineering+Student;Full+Stack+Developer;C%2B%2B+%26+Java+Developer;UI%2FUX+Designer" alt="Animated typing introduction" />
-</a>
 
 <p>
   <a href="mailto:sinamahabadi84@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sina" /></a>
@@ -48,13 +44,7 @@ I enjoy bringing ideas from the first sketch to a working product—combining cl
 
 <div align="center">
 
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="Animated JavaScript icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="Animated TypeScript icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="Animated React icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="Animated C++ icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Animated Java icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="Animated Sass icon" width="68" height="68" />
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="Animated GitHub icon" width="68" height="68" />
+<img src="./animated-skills.gif" alt="Animated badges for JavaScript, TypeScript, C++, Java, React, Node.js, Tailwind CSS, MUI, Unity, Figma, and GitHub" width="100%" />
 
 </div>
 
@@ -89,6 +79,6 @@ Have an idea, a project, or want to connect? Feel free to email me.
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=140&section=footer&text=THANKS%20FOR%20VISITING&fontSize=20&fontColor=F8FAFC&animation=twinkling" alt="Animated wave footer saying thanks for visiting" width="100%" />
+<img src="./animated-footer.gif" alt="Animated wave footer saying thanks for visiting" width="100%" />
 
 </div>

@@ -1,52 +1,80 @@
-<!-- README.md -->
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hi+I'm+Sina+Ein+Mahabadi;Full+Stack+Developer+%7C;From+Mashhad%2C+Iran;Welcome+to+my+GitHub+Universe!" alt="Typing SVG" />
+
+<!-- Animated banner: https://github.com/kyechan99/capsule-render -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Sina%20Ein%20Mahabadi&fontSize=42&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn" alt="Animated banner with the name Sina Ein Mahabadi" width="100%" />
+
+<br />
+
+<a href="mailto:sinamahabadi84@gmail.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Computer+Engineering+Student;Full+Stack+Developer;C%2B%2B+%26+Java+Developer;UI%2FUX+Designer" alt="Animated typing introduction" />
+</a>
+
+<p>
+  <a href="mailto:sinamahabadi84@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sina" /></a>
+  <a href="https://github.com/SinaEinMahabadi2005"><img src="https://img.shields.io/badge/GitHub-SinaEinMahabadi2005-181717?style=for-the-badge&logo=github&logoColor=white" alt="Sina's GitHub profile" /></a>
+  <img src="https://img.shields.io/badge/Location-Mashhad%2C%20Iran-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Mashhad, Iran" />
+</p>
+<img src="https://komarev.com/ghpvc/?username=SinaEinMahabadi2005&style=flat-square&color=06B6D4&label=PROFILE+VIEWS" alt="Profile view counter" />
+
 </div>
 
-<h1 align="center">Hi , I'm Sina Ein Mahabadi</h1>
-<h3 align="center">Full Stack Developer from Mashhad, Iran</h3>
+## 👋 About Me
 
----
+Hi! I'm **Sina Ein Mahabadi**, a Computer Engineering student at **Eqbal Lahoori University**, based in **Mashhad, Iran**. I build full stack applications, develop with **C++** and **Java**, and design thoughtful, user-friendly interfaces.
 
-### 🧠 About Me
+I enjoy bringing ideas from the first sketch to a working product—combining clean code, practical problem-solving, and a focus on the people using what I build.
 
-- 🎓 Computer Engineering Undergraduate  
-- 🌍 Based in Mashhad, Iran  
-- 💡 Passionate about building immersive digital experiences  
-- 🎯 Focused on clean UI/UX and scalable backend  
-- 📫 Email: sinaeinmahabadi@gmail.com
+## 🧰 Tech Stack
 
----
+### Languages & Styling
 
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SCSS-CD6799?style=for-the-badge&logo=sass&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-00C7B7?style=for-the-badge&logo=figma&logoColor=white"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,c,cpp,java,sass,bootstrap&perline=9&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, C, C++, Java, Sass, and Bootstrap icons" />
 </p>
 
----
+### Frameworks & Runtime
 
-
----
-
-### 📫 Connect with Me
-
-<p align="center">
-  <a href="mailto:sinaeinmahabadi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/SinaEinMahabadi2005"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs&perline=9&theme=dark" alt="React, Next.js, and Node.js icons" />
 </p>
+
+### Tools & Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma&perline=9&theme=dark" alt="Git, GitHub, and Figma icons" />
+</p>
+
+## 🎨 What I Do
+
+| Area | Focus |
+| --- | --- |
+| **Full Stack Development** | Building responsive web experiences with React, Next.js, and Node.js |
+| **Software Development** | Writing applications and solving problems with C++ and Java |
+| **UI/UX Design** | Creating clear, intuitive interfaces and prototypes in Figma |
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=SinaEinMahabadi2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics for Sina Ein Mahabadi" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinaEinMahabadi2005&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages in Sina's public GitHub repositories" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=SinaEinMahabadi2005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for Sina Ein Mahabadi" />
+
+</div>
+
+## 📬 Get in Touch
+
+Have an idea, a project, or want to connect? Feel free to email me.
+
+<div align="center">
+
+[![Email Sina](https://img.shields.io/badge/sinamahabadi84%40gmail.com-Email%20me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sinamahabadi84@gmail.com)
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=120&section=footer" alt="Decorative animated wave footer" width="100%" />
+
+</div>

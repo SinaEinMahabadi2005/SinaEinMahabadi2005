@@ -29,7 +29,7 @@ I enjoy bringing ideas from the first sketch to a working product—combining cl
 ### Languages & Styling
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,c,cpp,java,sass,bootstrap&perline=9&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, C, C++, Java, Sass, and Bootstrap icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,c,cpp,java,sass,bootstrap,tailwind,materialui&perline=11&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, C, C++, Java, Sass, Bootstrap, Tailwind CSS, and MUI icons" />
 </p>
 
 ### Frameworks & Runtime
@@ -48,7 +48,7 @@ I enjoy bringing ideas from the first sketch to a working product—combining cl
 
 | Area | Focus |
 | --- | --- |
-| **Full Stack Development** | Building responsive web experiences with React, Next.js, and Node.js |
+| **Full Stack Development** | Building responsive web experiences with React, Next.js, Node.js, Tailwind CSS, and MUI |
 | **Software Development** | Writing applications and solving problems with C++ and Java |
 | **UI/UX Design** | Creating clear, intuitive interfaces and prototypes in Figma |
 

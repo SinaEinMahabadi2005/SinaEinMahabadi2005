@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated banner: https://github.com/kyechan99/capsule-render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Sina%20Ein%20Mahabadi&fontSize=42&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn" alt="Animated banner with the name Sina Ein Mahabadi" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Sina%20Ein%20Mahabadi&fontSize=42&fontColor=F8FAFC&fontAlignY=38&animation=twinkling" alt="Animated banner with the name Sina Ein Mahabadi" width="100%" />
 
 <br />
 
@@ -32,10 +32,10 @@ I enjoy bringing ideas from the first sketch to a working product—combining cl
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,c,cpp,java,sass,bootstrap,tailwind,materialui&perline=11&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, C, C++, Java, Sass, Bootstrap, Tailwind CSS, and MUI icons" />
 </p>
 
-### Frameworks & Runtime
+### Frameworks, Runtime & Game Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs&perline=9&theme=dark" alt="React, Next.js, and Node.js icons" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,unity&perline=9&theme=dark" alt="React, Next.js, Node.js, and Unity icons" />
 </p>
 
 ### Tools & Design
@@ -44,12 +44,26 @@ I enjoy bringing ideas from the first sketch to a working product—combining cl
   <img src="https://skillicons.dev/icons?i=git,github,figma&perline=9&theme=dark" alt="Git, GitHub, and Figma icons" />
 </p>
 
+### ✨ Animated Tech Icons
+
+<div align="center">
+
+<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="Animated JavaScript icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="Animated TypeScript icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="Animated React icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="Animated C++ icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Animated Java icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="Animated Sass icon" width="68" height="68" />
+<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="Animated GitHub icon" width="68" height="68" />
+
+</div>
+
 ## 🎨 What I Do
 
 | Area | Focus |
 | --- | --- |
 | **Full Stack Development** | Building responsive web experiences with React, Next.js, Node.js, Tailwind CSS, and MUI |
-| **Software Development** | Writing applications and solving problems with C++ and Java |
+| **Software Development** | Writing applications and solving problems with C++, Java, and Unity |
 | **UI/UX Design** | Creating clear, intuitive interfaces and prototypes in Figma |
 
 ## 📊 GitHub Activity
@@ -75,6 +89,6 @@ Have an idea, a project, or want to connect? Feel free to email me.
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=120&section=footer" alt="Decorative animated wave footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=140&section=footer&text=THANKS%20FOR%20VISITING&fontSize=20&fontColor=F8FAFC&animation=twinkling" alt="Animated wave footer saying thanks for visiting" width="100%" />
 
 </div>
